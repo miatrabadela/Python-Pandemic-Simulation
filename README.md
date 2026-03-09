@@ -1,5 +1,5 @@
 # Linux Pandemic Simulation
-# Sneha Kopparapu - Mia Trabadela - Mackenzie Gonzales
+# Mia Trabadela
 ## Overview
 
 This project simulates the spread of a fictional virus called **Linux** over a 7-day period.  
